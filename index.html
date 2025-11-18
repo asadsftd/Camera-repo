@@ -4,8 +4,65 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 <body>
-    
+    <!-- Header section -->
+     <header class="container mx-auto" 
+     id="header">
+     <!-- nav -->
+      <nav class="flex items-center justify-between" 
+      id="nav-meno">
+        <i class="fa-solid fa-list" id="list"></i><h2 class="text-[35px] font-bold" 
+        id="nav-title">
+            Influencer products
+        </h2>
+        <ul class="flex items-center gap-5"
+         id="nav-list" >
+            <li class="text-[#3A3A3A] text-[18px]" id="nav-link" >Home</li>
+            <li class="text-[#3A3A3A text-[18px]" id="nav-link" >Products</li>
+            <li class="text-[#3A3A3A] text-[18px]" id="nav-link" >Sign Up</li>
+            <li class="text-[#3A3A3A] text-[18px]" id="nav-link" >Login</li>
+            <i class="fa-solid fa-magnifying-glass"></i>
+         <i class="fa-solid fa-bag-shopping"></i>
+        </ul>
+ </nav>
+<!-- hero section -->
+ <section class="mt-14"
+  id="hero">
+<!-- container -->
+ <div class="flex justify-between "
+  id="hero-container">
+    <!-- one card -->
+     <div class="">
+        <h2 class="text-[50px] font-bold" 
+        id="hero-title">
+            Start your Journey as <br> Influencer
+        </h2>
+        <p class="text-[18px] font-semibold w-[500px]" 
+        id="hero-dspt">
+        Lorem ipsum dolor sit amet, consectetur 
+        adipiscing elit. Sem vestibulum sed 
+        scelerisque eros. Lectus faucibus.
+    </p>
+    <div class="mt-3">
+        <button class="btn bg-[#E02C6D] text-white text-[20px] rounded-lg"
+     id="hero-btn">
+        Preebook now<i class="fa-solid fa-arrow-right"></i>
+    </button>
+    </div>
+     </div>
+     <!-- two card -->
+      <div class="">
+        <img src="images/main-camera.png" alt=""
+         class="w-[440px]" id="hero-img">
+      </div>
+      <!--  -->
+ </div>
+ </section>
+ </header>
 </body>
 </html>

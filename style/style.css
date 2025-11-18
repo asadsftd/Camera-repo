@@ -1,0 +1,41 @@
+#list{
+    display:none;
+}
+
+
+
+
+/* Responsive for mobail */
+@media screen and (max-width:576px) {
+    #header{
+        width: 95%;
+        margin: auto;
+    }
+    #nav-link{
+        display: none;
+    }
+    #nav-title{
+        font-size: 24px;
+        text-align: center;
+        display: none;
+    }
+    #list{
+        display: block;
+    }
+    #hero-container{
+        flex-direction: column-reverse;
+    }
+    #hero-title{
+        font-size: 25px;
+    }
+    #hero-dspt{
+        width: 98%;
+
+    }
+    #hero-img{
+        width: 100%;
+    }
+    #nav-meno{
+        margin-top: 20px;
+    }
+}
