@@ -38,4 +38,25 @@
     #nav-meno{
         margin-top: 20px;
     }
+    #card-one{
+        padding-left: 5px;
+    }
+    #main{
+        width: 90%;
+        margin:40px auto;
+    }
+    #service{
+        grid-template-columns: repeat(3,1fr);
+        gap: 20px;
+    }
+    #collection-container{
+        grid-template-columns: repeat(1, 1fr);
+        margin-top: 40px;
+    }
+    #img-one{
+        width: 100%;
+    }
+    #collection-text{
+        font-size: 25px;
+    }
 }
