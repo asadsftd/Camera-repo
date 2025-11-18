@@ -59,4 +59,14 @@
     #collection-text{
         font-size: 25px;
     }
+    #featur-container{
+        flex-direction: column;
+    }
+    #featur-title{
+        font-size: 25px;
+        
+    }
+    #featur-dspt{
+        width: 96%;
+    }
 }
